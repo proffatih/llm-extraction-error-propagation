@@ -1,0 +1,52 @@
+### HEADLINE: divergence at 10% error
+  transcription  bias_mu=-0.0045  bias_I2=+26.7  cov=0.910  flip=0.118  egger=0.288
+  confirmatory   bias_mu=+0.0175  bias_I2=+18.7  cov=0.919  flip=0.031  egger=0.061
+  directional    bias_mu=+0.0483  bias_I2=+12.5  cov=0.866  flip=0.070  egger=0.062
+  arm_swap       bias_mu=-0.0295  bias_I2= +8.7  cov=0.887  flip=0.090  egger=0.058
+  sd_as_se       bias_mu=+0.0078  bias_I2= +5.9  cov=0.939  flip=0.009  egger=0.061
+  missing_mcar   bias_mu=+0.0001  bias_I2= -0.2  cov=0.941  flip=0.025  egger=0.059
+  missing_mnar   bias_mu=-0.0001  bias_I2= +0.1  cov=0.943  flip=0.023  egger=0.058
+
+### Egger inflation (transcription)
+  p=0.025: egger=0.144
+  p=0.05: egger=0.205
+  p=0.1: egger=0.288
+  p=0.3: egger=0.381
+  clean baseline: 0.059
+
+### k paradox at 10%
+  directional    k=10:0.909  k=25:0.880  k=50:0.808
+  arm_swap       k=10:0.919  k=25:0.897  k=50:0.844
+  transcription  k=10:0.887  k=25:0.914  k=50:0.928
+  missing_mcar   k=10:0.935  k=25:0.942  k=50:0.948
+
+### confirmatory at mu=0 (invisible mechanism)
+  p=0.05: bias_mu=-0.0002 bias_I2=+11.9 flip=0.027
+  p=0.1: bias_mu=+0.0003 bias_I2=+21.0 flip=0.040
+  p=0.2: bias_mu=+0.0003 bias_I2=+32.8 flip=0.053
+  p=0.3: bias_mu=+0.0003 bias_I2=+40.0 flip=0.062
+
+### real data: clean
+    dataset   k      mu      p      I2  egger_p
+normand1999   9 -0.5307 0.0406 93.5343   0.6327
+ gibson2002  13 -0.1946 0.0115 55.3591   0.6379
+ curtis1998 102  1.2506 0.0000 61.3577   0.0000
+
+### real data: flips at 5% and 10%
+  normand1999  p=0.05: worst=directional    flip=0.348  (max dI2=0.5)
+  normand1999  p=0.1: worst=directional    flip=0.572  (max dI2=1.1)
+  gibson2002   p=0.05: worst=directional    flip=0.324  (max dI2=6.8)
+  gibson2002   p=0.1: worst=directional    flip=0.583  (max dI2=13.0)
+  curtis1998   p=0.05: worst=transcription  flip=0.000  (max dI2=6.9)
+  curtis1998   p=0.1: worst=transcription  flip=0.000  (max dI2=11.6)
+
+### tolerance summary (worst over k)
+                                     pooled effect  CI coverage  heterogeneity  conclusion  small-study test
+mechanism                                                                                                   
+Arm reversal                                  0.15        0.025          0.025       0.025               0.3
+Dispersion misread (SD vs SE)                 0.30        0.100          0.050       0.300               0.3
+Non-extraction, at random                     0.30        0.200          0.300       0.100               0.3
+Non-extraction, size-related                  0.30        0.200          0.300       0.150               0.3
+One-sided systematic misread                  0.10        0.025          0.025       0.050               0.3
+Prominence (confirmatory) selection           0.20        0.050          0.000       0.100               0.3
+Transcription slip                            0.30        0.000          0.000       0.025               0.0

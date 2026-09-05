@@ -1,0 +1,22 @@
+error_type,mechanism,k,pooled effect,CI coverage,heterogeneity,conclusion,small-study test,all criteria
+transcription,Transcription slip,10,0.3,0.0,0.025,0.025,0.025,0.0
+transcription,Transcription slip,25,0.3,0.05,0.0,0.025,0.0,0.0
+transcription,Transcription slip,50,0.3,0.05,0.0,0.05,0.0,0.0
+sd_as_se,Dispersion misread (SD vs SE),10,0.3,0.1,0.1,0.3,0.3,0.1
+sd_as_se,Dispersion misread (SD vs SE),25,0.3,0.2,0.05,0.3,0.3,0.05
+sd_as_se,Dispersion misread (SD vs SE),50,0.3,0.15,0.05,0.3,0.3,0.05
+arm_swap,Arm reversal,10,0.15,0.05,0.05,0.025,0.3,0.025
+arm_swap,Arm reversal,25,0.15,0.05,0.025,0.05,0.3,0.025
+arm_swap,Arm reversal,50,0.15,0.025,0.025,0.15,0.3,0.025
+directional,One-sided systematic misread,10,0.1,0.025,0.025,0.05,0.3,0.025
+directional,One-sided systematic misread,25,0.1,0.025,0.025,0.05,0.3,0.025
+directional,One-sided systematic misread,50,0.1,0.025,0.025,0.05,0.3,0.025
+confirmatory,Prominence (confirmatory) selection,10,0.2,0.05,0.025,0.1,0.3,0.025
+confirmatory,Prominence (confirmatory) selection,25,0.2,0.05,0.0,0.3,0.3,0.0
+confirmatory,Prominence (confirmatory) selection,50,0.2,0.05,0.0,0.3,0.3,0.0
+missing_mcar,"Non-extraction, at random",10,0.3,0.2,0.3,0.1,0.3,0.1
+missing_mcar,"Non-extraction, at random",25,0.3,0.3,0.3,0.3,0.3,0.3
+missing_mcar,"Non-extraction, at random",50,0.3,0.3,0.3,0.3,0.3,0.3
+missing_mnar,"Non-extraction, size-related",10,0.3,0.2,0.3,0.15,0.3,0.15
+missing_mnar,"Non-extraction, size-related",25,0.3,0.3,0.3,0.3,0.3,0.3
+missing_mnar,"Non-extraction, size-related",50,0.3,0.3,0.3,0.3,0.3,0.3
