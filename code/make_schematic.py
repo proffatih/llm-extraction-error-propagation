@@ -142,9 +142,6 @@ def main():
     fig.savefig(os.path.join(FIG, "fig1_schematic.pdf"))
     fig.savefig(os.path.join(FIG, "fig1_schematic.png"), dpi=600)
     plt.close(fig)
-
-    with open(os.path.join(FIG, "alt_text_fig1.md"), "w") as f:
-        f.write("## fig1_schematic\n\n" + ALT_TEXT + "\n")
     print("wrote fig1_schematic")
 
 

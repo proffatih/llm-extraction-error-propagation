@@ -1,5 +1,9 @@
 # Figure alt-text (Cambridge accessibility requirement)
 
+## fig1_schematic
+
+A three-column diagram. On the left, a grid representing the arm-level data-extraction table: four study rows and six columns headed m1, s1, n1, m2, s2 and n2, with four cells shaded to show where errors strike. Arrows lead from the table to four boxes in the centre, one per error family: wrong value in the wrong place (transcription slip, arm reversal); wrong dispersion (a standard deviation read as a standard error, off by a factor of the square root of n); wrong value systematically (one-sided misread, prominence selection); and no value at all (non-extraction, at random or size-related). Arrows continue to four boxes on the right listing what the review reports and what a 10 percent extraction error rate does to each: the pooled effect shifts by at most 0.05 standardised mean difference units; confidence-interval coverage falls to between 81 and 94 percent; heterogeneity is inflated by up to 27 percentage points; and the small-study test yields up to 29 percent false positives. A vertical arrow beside the right-hand column is labelled 'breaks sooner', pointing from the pooled effect at the top down to the small-study test at the bottom.
+
 ## fig2_divergence
 
 Two line charts against data-extraction error rate from 0 to 30 percent. Panel a, absolute bias in the pooled standardised mean difference, stays below or near the 0.05 tolerance line for every error mechanism except the one-sided systematic misread. Panel b, bias in I-squared, rises steeply and crosses the 5-percentage-point tolerance almost immediately: transcription slips inflate I-squared by about 27 points at a 10 percent error rate and prominence selection by about 19 points, while the same mechanisms leave the pooled effect almost unchanged.

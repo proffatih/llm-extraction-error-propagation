@@ -14,6 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 import figstyle
+from make_schematic import ALT_TEXT as SCHEMATIC_ALT
 figstyle.apply()
 C = figstyle.PALETTE
 
@@ -235,6 +236,7 @@ def main():
 
     with open(os.path.join(FIG, "alt_text.md"), "w") as f:
         f.write("# Figure alt-text (Cambridge accessibility requirement)\n\n")
+        f.write(f"## fig1_schematic\n\n{SCHEMATIC_ALT}\n\n")
         for name, alt in ALT:
             f.write(f"## {name}\n\n{alt}\n\n")
     print("wrote alt_text.md")
