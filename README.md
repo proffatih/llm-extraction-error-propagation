@@ -44,9 +44,15 @@ pip install -r requirements.txt
 
 python code/run_simulation.py    # 882 cells x 5000 replicates  (~5 min, 12 cores)
 python code/validate_real.py     # 3 published meta-analyses x 2000 draws (~2 min)
-python code/make_tables.py       # tolerance table + main tables
-python code/make_figures.py      # 5 figures (PDF + PNG, 300 dpi) + alt-text
+python code/make_tables.py       # tolerance table + summary tables (CSV)
+python code/make_tables_tex.py   # the article's LaTeX tables, generated from those results
+python code/make_schematic.py    # Figure 1 (conceptual)
+python code/make_figures.py      # Figures 2-6 (PDF + PNG, 600 dpi) + alt-text
+python code/audit_numbers.py     # asserts every number in the article against the results
 ```
+
+`audit_numbers.py` is the guard rail: it re-derives all 110 numeric claims made in
+the manuscript from the result files and fails loudly if any of them drifts.
 
 Every cell uses an explicitly seeded `numpy.random.default_rng` stream (base
 seed `20260905`, offset by cell index); real-data draws are seeded from a hash
@@ -59,10 +65,14 @@ of dataset, mechanism and rate. Reruns reproduce the published numbers exactly.
 | `code/sim_core.py` | Data-generating model, the seven error mechanisms, Hedges' *g*, DerSimonian–Laird meta-analysis, Egger's test |
 | `code/run_simulation.py` | The 882-cell grid (paired design: same review analysed clean and corrupted) |
 | `code/validate_real.py` | The same mechanisms applied to three published meta-analyses |
-| `code/make_tables.py` / `make_figures.py` | Tables and figures as they appear in the article |
+| `code/make_tables.py` | Tolerance table and summary tables (CSV) |
+| `code/make_tables_tex.py` | The article's LaTeX tables, generated from the results |
+| `code/make_schematic.py` / `make_figures.py` | Figures 1-6 as they appear in the article |
+| `code/figstyle.py` | Figure style: Times-metric fonts, Okabe-Ito colour-vision-safe palette, redundant markers and dash patterns |
+| `code/audit_numbers.py` | Re-derives every numeric claim in the article and asserts it |
 | `data/` | The three meta-analytic datasets, exported to CSV |
 | `results/` | Full result grid, real-data perturbations, tolerance table, and `key_numbers.txt` (every number quoted in the article) |
-| `figures/` | Figures 1–5 as PDF and 300 dpi PNG, plus accessibility alt-text |
+| `figures/` | Figures 1-6 as PDF and 600 dpi PNG, plus accessibility alt-text for each |
 
 ## The seven error mechanisms
 
@@ -89,7 +99,11 @@ prompts ⇒ *p* ≈ 0.10–0.13).
   `statsmodels.stats.meta_analysis` to **eight decimal places**.
 * All cells at a 0% error rate return bias, *I²* shift and conclusion-flip rate
   **identically zero**.
-* The clean pipeline is unbiased for *μ* and attains 93–97% coverage.
+* The clean pipeline is unbiased for *μ*; coverage under no error ranges from
+  91.2% to 96.6%, the low end at *k*=10 with *τ²*=0.10, matching the known
+  under-coverage of DerSimonian–Laird intervals when heterogeneity is high and
+  studies are few.
+* `audit_numbers.py` checks all 110 numeric claims in the article: **110 pass, 0 fail**.
 
 ## No language model was run in this study
 
