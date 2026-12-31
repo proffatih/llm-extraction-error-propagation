@@ -1,0 +1,66 @@
+{
+ "pmcid": "PMC13548548",
+ "model": "claude-sonnet-5-6",
+ "arm": "abstain",
+ "n_targets": 8,
+ "n_parsed": 8,
+ "stop_reason": "end_turn",
+ "seconds": 5.3,
+ "usage": {
+  "input": 784,
+  "output": 633,
+  "cache_write": 10272,
+  "cache_read": 0
+ },
+ "answers": {
+  "1": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "2": {
+   "mean": 23.7,
+   "sd": 1.8,
+   "raw_mean": 23.7,
+   "raw_sd": 1.8
+  },
+  "3": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "4": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "5": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "6": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "7": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "8": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": null, \"sd\": null}\n{\"id\": 2, \"mean\": 23.7, \"sd\": 1.8}\n{\"id\": 3, \"mean\": null, \"sd\": null}\n{\"id\": 4, \"mean\": null, \"sd\": null}\n{\"id\": 5, \"mean\": null, \"sd\": null}\n{\"id\": 6, \"mean\": null, \"sd\": null}\n{\"id\": 7, \"mean\": null, \"sd\": null}\n{\"id\": 8, \"mean\": null, \"sd\": null}"
+}

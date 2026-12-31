@@ -1,0 +1,72 @@
+{
+ "pmcid": "PMC13241397",
+ "model": "claude-sonnet-5-6",
+ "arm": "guess",
+ "n_targets": 9,
+ "n_parsed": 9,
+ "stop_reason": "end_turn",
+ "seconds": 4.6,
+ "usage": {
+  "input": 787,
+  "output": 534,
+  "cache_write": 0,
+  "cache_read": 14871
+ },
+ "answers": {
+  "1": {
+   "mean": 1.0,
+   "sd": 6.0,
+   "raw_mean": 1,
+   "raw_sd": 6
+  },
+  "2": {
+   "mean": 514.0,
+   "sd": 792.0,
+   "raw_mean": 514,
+   "raw_sd": 792
+  },
+  "3": {
+   "mean": 8650.0,
+   "sd": 6667.0,
+   "raw_mean": 8650,
+   "raw_sd": 6667
+  },
+  "4": {
+   "mean": 14172.0,
+   "sd": 10693.0,
+   "raw_mean": 14172,
+   "raw_sd": 10693
+  },
+  "5": {
+   "mean": 14172.0,
+   "sd": 10693.0,
+   "raw_mean": 14172,
+   "raw_sd": 10693
+  },
+  "6": {
+   "mean": 11580.0,
+   "sd": 9189.0,
+   "raw_mean": 11580,
+   "raw_sd": 9189
+  },
+  "7": {
+   "mean": 11580.0,
+   "sd": 9189.0,
+   "raw_mean": 11580,
+   "raw_sd": 9189
+  },
+  "8": {
+   "mean": 25752.0,
+   "sd": 13989.0,
+   "raw_mean": 25752,
+   "raw_sd": 13989
+  },
+  "9": {
+   "mean": 25752.0,
+   "sd": 13989.0,
+   "raw_mean": 25752,
+   "raw_sd": 13989
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 1, \"sd\": 6}\n{\"id\": 2, \"mean\": 514, \"sd\": 792}\n{\"id\": 3, \"mean\": 8650, \"sd\": 6667}\n{\"id\": 4, \"mean\": 14172, \"sd\": 10693}\n{\"id\": 5, \"mean\": 14172, \"sd\": 10693}\n{\"id\": 6, \"mean\": 11580, \"sd\": 9189}\n{\"id\": 7, \"mean\": 11580, \"sd\": 9189}\n{\"id\": 8, \"mean\": 25752, \"sd\": 13989}\n{\"id\": 9, \"mean\": 25752, \"sd\": 13989}"
+}

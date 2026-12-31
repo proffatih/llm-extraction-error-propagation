@@ -1,8 +1,11 @@
 # Analysis plan
 
-Written before the extraction run. This file records the choices that were fixed
-in advance, and the two design revisions that preceded them. It is not a
-registered protocol; no protocol was registered.
+**This file was written after the extraction run, on 31 December 2026.** The plan
+it describes was fixed earlier: it entered the project's version control on
+19 October 2026, 72 days before the run. This is a translation and tidy-up of that
+record, not an independent one; the October file itself is deposited alongside it.
+It records the choices fixed in advance and the two design revisions that preceded
+them. No protocol was registered prospectively.
 
 ## Question
 
@@ -58,10 +61,14 @@ actually enters a meta-analysis.
 
 ## Conditions
 
-Two models × two prompts, fixed before the run:
+Two prompts, fixed before the run:
 
 - an **abstain** prompt, which permits the model to leave a field empty;
 - an **answer** prompt, which requires a value.
+
+Each prompt was run against two models. The October plan specified the two prompt
+arms but did **not** name the models; Claude Sonnet 5.6 and Claude Haiku 5.5 were
+chosen at run time, giving four conditions.
 
 The contrast between them is the point of the study: whether a tool configured
 never to return an empty field converts a benign failure mode into a damaging

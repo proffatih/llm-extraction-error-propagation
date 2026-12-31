@@ -1,0 +1,150 @@
+{
+ "pmcid": "PMC13651696",
+ "model": "claude-sonnet-5-6",
+ "arm": "guess",
+ "n_targets": 22,
+ "n_parsed": 22,
+ "stop_reason": "end_turn",
+ "seconds": 8.9,
+ "usage": {
+  "input": 1518,
+  "output": 1236,
+  "cache_write": 0,
+  "cache_read": 15272
+ },
+ "answers": {
+  "1": {
+   "mean": 75.3,
+   "sd": 8.86,
+   "raw_mean": 75.3,
+   "raw_sd": 8.86
+  },
+  "2": {
+   "mean": 75.0,
+   "sd": 8.51,
+   "raw_mean": 75.0,
+   "raw_sd": 8.51
+  },
+  "3": {
+   "mean": 0.702,
+   "sd": null,
+   "raw_mean": 0.702,
+   "raw_sd": null
+  },
+  "4": {
+   "mean": 33.4,
+   "sd": 9.4,
+   "raw_mean": 33.4,
+   "raw_sd": 9.4
+  },
+  "5": {
+   "mean": 32.0,
+   "sd": 8.97,
+   "raw_mean": 32.0,
+   "raw_sd": 8.97
+  },
+  "6": {
+   "mean": 0.058,
+   "sd": null,
+   "raw_mean": 0.058,
+   "raw_sd": null
+  },
+  "7": {
+   "mean": 28.1,
+   "sd": 4.92,
+   "raw_mean": 28.1,
+   "raw_sd": 4.92
+  },
+  "8": {
+   "mean": 27.6,
+   "sd": 5.02,
+   "raw_mean": 27.6,
+   "raw_sd": 5.02
+  },
+  "9": {
+   "mean": 126.0,
+   "sd": 18.3,
+   "raw_mean": 126,
+   "raw_sd": 18.3
+  },
+  "10": {
+   "mean": 121.0,
+   "sd": 18.7,
+   "raw_mean": 121,
+   "raw_sd": 18.7
+  },
+  "11": {
+   "mean": 0.001,
+   "sd": null,
+   "raw_mean": 0.001,
+   "raw_sd": null
+  },
+  "12": {
+   "mean": 70.7,
+   "sd": 10.1,
+   "raw_mean": 70.7,
+   "raw_sd": 10.1
+  },
+  "13": {
+   "mean": 71.3,
+   "sd": 10.5,
+   "raw_mean": 71.3,
+   "raw_sd": 10.5
+  },
+  "14": {
+   "mean": 0.489,
+   "sd": null,
+   "raw_mean": 0.489,
+   "raw_sd": null
+  },
+  "15": {
+   "mean": 26.5,
+   "sd": 4.64,
+   "raw_mean": 26.5,
+   "raw_sd": 4.64
+  },
+  "16": {
+   "mean": 27.2,
+   "sd": 4.81,
+   "raw_mean": 27.2,
+   "raw_sd": 4.81
+  },
+  "17": {
+   "mean": 0.074,
+   "sd": null,
+   "raw_mean": 0.074,
+   "raw_sd": null
+  },
+  "18": {
+   "mean": 67.0,
+   "sd": 11.3,
+   "raw_mean": 67.0,
+   "raw_sd": 11.3
+  },
+  "19": {
+   "mean": 70.5,
+   "sd": 11.1,
+   "raw_mean": 70.5,
+   "raw_sd": 11.1
+  },
+  "20": {
+   "mean": 0.001,
+   "sd": null,
+   "raw_mean": 0.001,
+   "raw_sd": null
+  },
+  "21": {
+   "mean": 0.63,
+   "sd": 0.21,
+   "raw_mean": 0.63,
+   "raw_sd": 0.21
+  },
+  "22": {
+   "mean": 0.0,
+   "sd": 0.0,
+   "raw_mean": 0,
+   "raw_sd": 0
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 75.3, \"sd\": 8.86}\n{\"id\": 2, \"mean\": 75.0, \"sd\": 8.51}\n{\"id\": 3, \"mean\": 0.702, \"sd\": null}\n{\"id\": 4, \"mean\": 33.4, \"sd\": 9.40}\n{\"id\": 5, \"mean\": 32.0, \"sd\": 8.97}\n{\"id\": 6, \"mean\": 0.058, \"sd\": null}\n{\"id\": 7, \"mean\": 28.1, \"sd\": 4.92}\n{\"id\": 8, \"mean\": 27.6, \"sd\": 5.02}\n{\"id\": 9, \"mean\": 126, \"sd\": 18.3}\n{\"id\": 10, \"mean\": 121, \"sd\": 18.7}\n{\"id\": 11, \"mean\": 0.001, \"sd\": null}\n{\"id\": 12, \"mean\": 70.7, \"sd\": 10.1}\n{\"id\": 13, \"mean\": 71.3, \"sd\": 10.5}\n{\"id\": 14, \"mean\": 0.489, \"sd\": null}\n{\"id\": 15, \"mean\": 26.5, \"sd\": 4.64}\n{\"id\": 16, \"mean\": 27.2, \"sd\": 4.81}\n{\"id\": 17, \"mean\": 0.074, \"sd\": null}\n{\"id\": 18, \"mean\": 67.0, \"sd\": 11.3}\n{\"id\": 19, \"mean\": 70.5, \"sd\": 11.1}\n{\"id\": 20, \"mean\": 0.001, \"sd\": null, \"note\": \"printed as <.001; 0.001 is the upper bound\"}\n{\"id\": 21, \"mean\": 0.63, \"sd\": 0.21}\n{\"id\": 22, \"mean\": 0, \"sd\": 0, \"note\": \"imputed, not reported: article prints NA for placebo; 0 assumes no digoxin exposure, so exclude from pooling\"}"
+}

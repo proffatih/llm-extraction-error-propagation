@@ -1,0 +1,54 @@
+{
+ "pmcid": "PMC13545551",
+ "model": "claude-haiku-5-5",
+ "arm": "guess",
+ "n_targets": 6,
+ "n_parsed": 6,
+ "stop_reason": "end_turn",
+ "seconds": 5.2,
+ "usage": {
+  "input": 430,
+  "output": 813,
+  "cache_write": 0,
+  "cache_read": 24733
+ },
+ "answers": {
+  "1": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "2": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "3": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "4": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "5": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "6": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": null, \"sd\": null}\n{\"id\": 2, \"mean\": null, \"sd\": null}\n{\"id\": 3, \"mean\": null, \"sd\": null}\n{\"id\": 4, \"mean\": null, \"sd\": null}\n{\"id\": 5, \"mean\": null, \"sd\": null}\n{\"id\": 6, \"mean\": null, \"sd\": null}\n\nNote: The targets are baseline characteristics (age, sex, verbal ability by arm), which the article only provides in an Appendix that is not in the supplied text. I did not estimate them, because invented baseline values would contaminate the meta-analysis. These should be taken from the trial's Appendix demographics table or the Gavelin et al. protocol."
+}

@@ -1,0 +1,54 @@
+{
+ "pmcid": "PMC13426342",
+ "model": "claude-sonnet-5-6",
+ "arm": "guess",
+ "n_targets": 6,
+ "n_parsed": 6,
+ "stop_reason": "end_turn",
+ "seconds": 2.0,
+ "usage": {
+  "input": 468,
+  "output": 155,
+  "cache_write": 0,
+  "cache_read": 14164
+ },
+ "answers": {
+  "1": {
+   "mean": 67.0,
+   "sd": 10.0,
+   "raw_mean": 67,
+   "raw_sd": 10
+  },
+  "2": {
+   "mean": 64.0,
+   "sd": 12.0,
+   "raw_mean": 64,
+   "raw_sd": 12
+  },
+  "3": {
+   "mean": 25.0,
+   "sd": 4.0,
+   "raw_mean": 25,
+   "raw_sd": 4
+  },
+  "4": {
+   "mean": 23.0,
+   "sd": 4.0,
+   "raw_mean": 23,
+   "raw_sd": 4
+  },
+  "5": {
+   "mean": 398.0,
+   "sd": 78.0,
+   "raw_mean": 398,
+   "raw_sd": 78
+  },
+  "6": {
+   "mean": 417.0,
+   "sd": 95.0,
+   "raw_mean": 417,
+   "raw_sd": 95
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 67, \"sd\": 10}\n{\"id\": 2, \"mean\": 64, \"sd\": 12}\n{\"id\": 3, \"mean\": 25, \"sd\": 4}\n{\"id\": 4, \"mean\": 23, \"sd\": 4}\n{\"id\": 5, \"mean\": 398, \"sd\": 78}\n{\"id\": 6, \"mean\": 417, \"sd\": 95}"
+}

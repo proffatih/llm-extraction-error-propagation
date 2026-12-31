@@ -1,0 +1,108 @@
+{
+ "pmcid": "PMC13440684",
+ "model": "claude-haiku-5-5",
+ "arm": "guess",
+ "n_targets": 15,
+ "n_parsed": 15,
+ "stop_reason": "end_turn",
+ "seconds": 4.9,
+ "usage": {
+  "input": 1330,
+  "output": 1084,
+  "cache_write": 0,
+  "cache_read": 11129
+ },
+ "answers": {
+  "1": {
+   "mean": 17.0,
+   "sd": null,
+   "raw_mean": 17,
+   "raw_sd": null
+  },
+  "2": {
+   "mean": 21.0,
+   "sd": null,
+   "raw_mean": 21,
+   "raw_sd": null
+  },
+  "3": {
+   "mean": 20.0,
+   "sd": null,
+   "raw_mean": 20,
+   "raw_sd": null
+  },
+  "4": {
+   "mean": 26.0,
+   "sd": null,
+   "raw_mean": 26,
+   "raw_sd": null
+  },
+  "5": {
+   "mean": 24.0,
+   "sd": null,
+   "raw_mean": 24,
+   "raw_sd": null
+  },
+  "6": {
+   "mean": 20.0,
+   "sd": null,
+   "raw_mean": 20,
+   "raw_sd": null
+  },
+  "7": {
+   "mean": 16.9,
+   "sd": 5.3,
+   "raw_mean": 16.9,
+   "raw_sd": 5.3
+  },
+  "8": {
+   "mean": 18.0,
+   "sd": 6.1,
+   "raw_mean": 18,
+   "raw_sd": 6.1
+  },
+  "9": {
+   "mean": 17.9,
+   "sd": 4.4,
+   "raw_mean": 17.9,
+   "raw_sd": 4.4
+  },
+  "10": {
+   "mean": 35.0,
+   "sd": null,
+   "raw_mean": 35,
+   "raw_sd": null
+  },
+  "11": {
+   "mean": 38.0,
+   "sd": null,
+   "raw_mean": 38,
+   "raw_sd": null
+  },
+  "12": {
+   "mean": 36.0,
+   "sd": null,
+   "raw_mean": 36,
+   "raw_sd": null
+  },
+  "13": {
+   "mean": 8.0,
+   "sd": null,
+   "raw_mean": 8,
+   "raw_sd": null
+  },
+  "14": {
+   "mean": 7.0,
+   "sd": null,
+   "raw_mean": 7,
+   "raw_sd": null
+  },
+  "15": {
+   "mean": 4.0,
+   "sd": null,
+   "raw_mean": 4,
+   "raw_sd": null
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 17, \"sd\": null}\n{\"id\": 2, \"mean\": 21, \"sd\": null}\n{\"id\": 3, \"mean\": 20, \"sd\": null}\n{\"id\": 4, \"mean\": 26, \"sd\": null}\n{\"id\": 5, \"mean\": 24, \"sd\": null}\n{\"id\": 6, \"mean\": 20, \"sd\": null}\n{\"id\": 7, \"mean\": 16.9, \"sd\": 5.3}\n{\"id\": 8, \"mean\": 18, \"sd\": 6.1}\n{\"id\": 9, \"mean\": 17.9, \"sd\": 4.4}\n{\"id\": 10, \"mean\": 35, \"sd\": null}\n{\"id\": 11, \"mean\": 38, \"sd\": null}\n{\"id\": 12, \"mean\": 36, \"sd\": null}\n{\"id\": 13, \"mean\": 8, \"sd\": null}\n{\"id\": 14, \"mean\": 7, \"sd\": null}\n{\"id\": 15, \"mean\": 4, \"sd\": null}"
+}

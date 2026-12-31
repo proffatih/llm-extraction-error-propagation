@@ -1,0 +1,102 @@
+{
+ "pmcid": "PMC13537049",
+ "model": "claude-haiku-5-5",
+ "arm": "abstain",
+ "n_targets": 14,
+ "n_parsed": 14,
+ "stop_reason": "end_turn",
+ "seconds": 4.8,
+ "usage": {
+  "input": 1009,
+  "output": 1089,
+  "cache_write": 14839,
+  "cache_read": 0
+ },
+ "answers": {
+  "1": {
+   "mean": 39.8,
+   "sd": 11.67,
+   "raw_mean": 39.8,
+   "raw_sd": 11.67
+  },
+  "2": {
+   "mean": 38.43,
+   "sd": 10.81,
+   "raw_mean": 38.43,
+   "raw_sd": 10.81
+  },
+  "3": {
+   "mean": 161.17,
+   "sd": 3.69,
+   "raw_mean": 161.17,
+   "raw_sd": 3.69
+  },
+  "4": {
+   "mean": 162.07,
+   "sd": 3.78,
+   "raw_mean": 162.07,
+   "raw_sd": 3.78
+  },
+  "5": {
+   "mean": 75.63,
+   "sd": 5.01,
+   "raw_mean": 75.63,
+   "raw_sd": 5.01
+  },
+  "6": {
+   "mean": null,
+   "sd": 5.86,
+   "raw_mean": null,
+   "raw_sd": 5.86
+  },
+  "7": {
+   "mean": 28.75,
+   "sd": 1.45,
+   "raw_mean": 28.75,
+   "raw_sd": 1.45
+  },
+  "8": {
+   "mean": 28.62,
+   "sd": 1.41,
+   "raw_mean": 28.62,
+   "raw_sd": 1.41
+  },
+  "9": {
+   "mean": 90.5,
+   "sd": 7.37,
+   "raw_mean": 90.5,
+   "raw_sd": 7.37
+  },
+  "10": {
+   "mean": 88.87,
+   "sd": 7.23,
+   "raw_mean": 88.87,
+   "raw_sd": 7.23
+  },
+  "11": {
+   "mean": 102.9,
+   "sd": 5.95,
+   "raw_mean": 102.9,
+   "raw_sd": 5.95
+  },
+  "12": {
+   "mean": 101.07,
+   "sd": null,
+   "raw_mean": 101.07,
+   "raw_sd": null
+  },
+  "13": {
+   "mean": 0.87,
+   "sd": 0.03,
+   "raw_mean": 0.87,
+   "raw_sd": 0.03
+  },
+  "14": {
+   "mean": 0.88,
+   "sd": 0.04,
+   "raw_mean": 0.88,
+   "raw_sd": 0.04
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 39.80, \"sd\": 11.67}\n{\"id\": 2, \"mean\": 38.43, \"sd\": 10.81}\n{\"id\": 3, \"mean\": 161.17, \"sd\": 3.69}\n{\"id\": 4, \"mean\": 162.07, \"sd\": 3.78}\n{\"id\": 5, \"mean\": 75.63, \"sd\": 5.01}\n{\"id\": 6, \"mean\": null, \"sd\": 5.86}\n{\"id\": 7, \"mean\": 28.75, \"sd\": 1.45}\n{\"id\": 8, \"mean\": 28.62, \"sd\": 1.41}\n{\"id\": 9, \"mean\": 90.50, \"sd\": 7.37}\n{\"id\": 10, \"mean\": 88.87, \"sd\": 7.23}\n{\"id\": 11, \"mean\": 102.90, \"sd\": 5.95}\n{\"id\": 12, \"mean\": 101.07, \"sd\": null}\n{\"id\": 13, \"mean\": 0.87, \"sd\": 0.03}\n{\"id\": 14, \"mean\": 0.88, \"sd\": 0.04}"
+}

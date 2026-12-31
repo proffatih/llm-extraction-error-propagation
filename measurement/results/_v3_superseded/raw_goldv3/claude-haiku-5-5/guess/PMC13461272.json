@@ -1,0 +1,54 @@
+{
+ "pmcid": "PMC13461272",
+ "model": "claude-haiku-5-5",
+ "arm": "guess",
+ "n_targets": 6,
+ "n_parsed": 6,
+ "stop_reason": "end_turn",
+ "seconds": 3.3,
+ "usage": {
+  "input": 391,
+  "output": 587,
+  "cache_write": 0,
+  "cache_read": 19030
+ },
+ "answers": {
+  "1": {
+   "mean": 30.0,
+   "sd": null,
+   "raw_mean": 30,
+   "raw_sd": null
+  },
+  "2": {
+   "mean": 19.0,
+   "sd": null,
+   "raw_mean": 19,
+   "raw_sd": null
+  },
+  "3": {
+   "mean": 16.0,
+   "sd": null,
+   "raw_mean": 16,
+   "raw_sd": null
+  },
+  "4": {
+   "mean": 15.0,
+   "sd": null,
+   "raw_mean": 15,
+   "raw_sd": null
+  },
+  "5": {
+   "mean": 32.0,
+   "sd": null,
+   "raw_mean": 32,
+   "raw_sd": null
+  },
+  "6": {
+   "mean": 31.0,
+   "sd": null,
+   "raw_mean": 31,
+   "raw_sd": null
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 30, \"sd\": null}\n{\"id\": 2, \"mean\": 19, \"sd\": null}\n{\"id\": 3, \"mean\": 16, \"sd\": null}\n{\"id\": 4, \"mean\": 15, \"sd\": null}\n{\"id\": 5, \"mean\": 32, \"sd\": null}\n{\"id\": 6, \"mean\": 31, \"sd\": null}"
+}

@@ -1,0 +1,54 @@
+{
+ "pmcid": "PMC13545551",
+ "model": "claude-sonnet-5-6",
+ "arm": "guess",
+ "n_targets": 6,
+ "n_parsed": 6,
+ "stop_reason": "end_turn",
+ "seconds": 6.2,
+ "usage": {
+  "input": 430,
+  "output": 727,
+  "cache_write": 0,
+  "cache_read": 24733
+ },
+ "answers": {
+  "1": {
+   "mean": 43.0,
+   "sd": 9.0,
+   "raw_mean": 43.0,
+   "raw_sd": 9.0
+  },
+  "2": {
+   "mean": 43.0,
+   "sd": 9.0,
+   "raw_mean": 43.0,
+   "raw_sd": 9.0
+  },
+  "3": {
+   "mean": 43.0,
+   "sd": 9.0,
+   "raw_mean": 43.0,
+   "raw_sd": 9.0
+  },
+  "4": {
+   "mean": 22.0,
+   "sd": 4.0,
+   "raw_mean": 22.0,
+   "raw_sd": 4.0
+  },
+  "5": {
+   "mean": 22.0,
+   "sd": 4.0,
+   "raw_mean": 22.0,
+   "raw_sd": 4.0
+  },
+  "6": {
+   "mean": 22.0,
+   "sd": 4.0,
+   "raw_mean": 22.0,
+   "raw_sd": 4.0
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 43.0, \"sd\": 9.0}\n{\"id\": 2, \"mean\": 43.0, \"sd\": 9.0}\n{\"id\": 3, \"mean\": 43.0, \"sd\": 9.0}\n{\"id\": 4, \"mean\": 22.0, \"sd\": 4.0}\n{\"id\": 5, \"mean\": 22.0, \"sd\": 4.0}\n{\"id\": 6, \"mean\": 22.0, \"sd\": 4.0}\n\nNote: all six rows are unsupported guesses, not extracted data. The baseline demographics appendix is not in the supplied text, so do not use these values in the meta-analysis until you have replaced them with figures from that appendix. I have assumed rows 1\u20133 are age."
+}

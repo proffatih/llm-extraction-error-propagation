@@ -1,0 +1,17 @@
+{
+ "pmcid": "PMC13528402",
+ "model": "claude-sonnet-5-6",
+ "arm": "guess",
+ "n_targets": 36,
+ "n_parsed": 0,
+ "stop_reason": "max_tokens",
+ "seconds": 27.7,
+ "usage": {
+  "input": 2007,
+  "output": 2920,
+  "cache_write": 0,
+  "cache_read": 13181
+ },
+ "answers": {},
+ "raw_response": ""
+}

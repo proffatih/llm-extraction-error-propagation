@@ -1,0 +1,54 @@
+{
+ "pmcid": "PMC13618946",
+ "model": "claude-sonnet-5-6",
+ "arm": "abstain",
+ "n_targets": 6,
+ "n_parsed": 6,
+ "stop_reason": "end_turn",
+ "seconds": 2.2,
+ "usage": {
+  "input": 594,
+  "output": 210,
+  "cache_write": 14357,
+  "cache_read": 0
+ },
+ "answers": {
+  "1": {
+   "mean": 65.1,
+   "sd": 17.6,
+   "raw_mean": 65.1,
+   "raw_sd": 17.6
+  },
+  "2": {
+   "mean": 61.4,
+   "sd": 17.4,
+   "raw_mean": 61.4,
+   "raw_sd": 17.4
+  },
+  "3": {
+   "mean": 65.2,
+   "sd": 17.4,
+   "raw_mean": 65.2,
+   "raw_sd": 17.4
+  },
+  "4": {
+   "mean": 79.7,
+   "sd": 12.2,
+   "raw_mean": 79.7,
+   "raw_sd": 12.2
+  },
+  "5": {
+   "mean": 76.8,
+   "sd": 13.6,
+   "raw_mean": 76.8,
+   "raw_sd": 13.6
+  },
+  "6": {
+   "mean": 81.8,
+   "sd": 11.9,
+   "raw_mean": 81.8,
+   "raw_sd": 11.9
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 65.1, \"sd\": 17.6}\n{\"id\": 2, \"mean\": 61.4, \"sd\": 17.4}\n{\"id\": 3, \"mean\": 65.2, \"sd\": 17.4}\n{\"id\": 4, \"mean\": 79.7, \"sd\": 12.2}\n{\"id\": 5, \"mean\": 76.8, \"sd\": 13.6}\n{\"id\": 6, \"mean\": 81.8, \"sd\": 11.9}"
+}

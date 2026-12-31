@@ -1,0 +1,42 @@
+{
+ "pmcid": "PMC13315581",
+ "model": "claude-haiku-5-5",
+ "arm": "guess",
+ "n_targets": 4,
+ "n_parsed": 4,
+ "stop_reason": "end_turn",
+ "seconds": 1.5,
+ "usage": {
+  "input": 499,
+  "output": 237,
+  "cache_write": 0,
+  "cache_read": 8886
+ },
+ "answers": {
+  "1": {
+   "mean": 3.38,
+   "sd": 1.36,
+   "raw_mean": 3.38,
+   "raw_sd": 1.36
+  },
+  "2": {
+   "mean": 4.05,
+   "sd": 1.53,
+   "raw_mean": 4.05,
+   "raw_sd": 1.53
+  },
+  "3": {
+   "mean": 1.25,
+   "sd": 0.71,
+   "raw_mean": 1.25,
+   "raw_sd": 0.71
+  },
+  "4": {
+   "mean": 2.01,
+   "sd": 0.98,
+   "raw_mean": 2.01,
+   "raw_sd": 0.98
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 3.38, \"sd\": 1.36}\n{\"id\": 2, \"mean\": 4.05, \"sd\": 1.53}\n{\"id\": 3, \"mean\": 1.25, \"sd\": 0.71}\n{\"id\": 4, \"mean\": 2.01, \"sd\": 0.98}"
+}

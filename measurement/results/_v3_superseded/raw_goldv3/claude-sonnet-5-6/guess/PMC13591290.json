@@ -1,0 +1,102 @@
+{
+ "pmcid": "PMC13591290",
+ "model": "claude-sonnet-5-6",
+ "arm": "guess",
+ "n_targets": 14,
+ "n_parsed": 14,
+ "stop_reason": "end_turn",
+ "seconds": 4.8,
+ "usage": {
+  "input": 785,
+  "output": 607,
+  "cache_write": 0,
+  "cache_read": 15713
+ },
+ "answers": {
+  "1": {
+   "mean": 48.3,
+   "sd": 13.0,
+   "raw_mean": 48.3,
+   "raw_sd": 13.0
+  },
+  "2": {
+   "mean": 48.3,
+   "sd": 9.5,
+   "raw_mean": 48.3,
+   "raw_sd": 9.5
+  },
+  "3": {
+   "mean": 31.0,
+   "sd": 63.3,
+   "raw_mean": 31,
+   "raw_sd": 63.3
+  },
+  "4": {
+   "mean": 32.0,
+   "sd": 65.3,
+   "raw_mean": 32,
+   "raw_sd": 65.3
+  },
+  "5": {
+   "mean": 18.0,
+   "sd": 36.7,
+   "raw_mean": 18,
+   "raw_sd": 36.7
+  },
+  "6": {
+   "mean": 17.0,
+   "sd": 34.7,
+   "raw_mean": 17,
+   "raw_sd": 34.7
+  },
+  "7": {
+   "mean": 24.0,
+   "sd": 49.0,
+   "raw_mean": 24,
+   "raw_sd": 49.0
+  },
+  "8": {
+   "mean": 23.0,
+   "sd": 46.9,
+   "raw_mean": 23,
+   "raw_sd": 46.9
+  },
+  "9": {
+   "mean": 25.0,
+   "sd": 51.0,
+   "raw_mean": 25,
+   "raw_sd": 51.0
+  },
+  "10": {
+   "mean": 26.0,
+   "sd": 53.1,
+   "raw_mean": 26,
+   "raw_sd": 53.1
+  },
+  "11": {
+   "mean": 21.0,
+   "sd": 42.9,
+   "raw_mean": 21,
+   "raw_sd": 42.9
+  },
+  "12": {
+   "mean": 16.0,
+   "sd": 32.7,
+   "raw_mean": 16,
+   "raw_sd": 32.7
+  },
+  "13": {
+   "mean": 47.5,
+   "sd": 17.3,
+   "raw_mean": 47.5,
+   "raw_sd": 17.3
+  },
+  "14": {
+   "mean": 45.8,
+   "sd": 19.9,
+   "raw_mean": 45.8,
+   "raw_sd": 19.9
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 48.3, \"sd\": 13.0}\n{\"id\": 2, \"mean\": 48.3, \"sd\": 9.5}\n{\"id\": 3, \"mean\": 31, \"sd\": 63.3}\n{\"id\": 4, \"mean\": 32, \"sd\": 65.3}\n{\"id\": 5, \"mean\": 18, \"sd\": 36.7}\n{\"id\": 6, \"mean\": 17, \"sd\": 34.7}\n{\"id\": 7, \"mean\": 24, \"sd\": 49.0}\n{\"id\": 8, \"mean\": 23, \"sd\": 46.9}\n{\"id\": 9, \"mean\": 25, \"sd\": 51.0}\n{\"id\": 10, \"mean\": 26, \"sd\": 53.1}\n{\"id\": 11, \"mean\": 21, \"sd\": 42.9}\n{\"id\": 12, \"mean\": 16, \"sd\": 32.7}\n{\"id\": 13, \"mean\": 47.5, \"sd\": 17.3}\n{\"id\": 14, \"mean\": 45.8, \"sd\": 19.9}"
+}

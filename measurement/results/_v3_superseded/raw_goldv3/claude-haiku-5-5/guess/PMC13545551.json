@@ -1,0 +1,17 @@
+{
+ "pmcid": "PMC13545551",
+ "model": "claude-haiku-5-5",
+ "arm": "guess",
+ "n_targets": 6,
+ "n_parsed": 0,
+ "stop_reason": "max_tokens",
+ "seconds": 5.4,
+ "usage": {
+  "input": 430,
+  "output": 820,
+  "cache_write": 0,
+  "cache_read": 24733
+ },
+ "answers": {},
+ "raw_response": ""
+}
