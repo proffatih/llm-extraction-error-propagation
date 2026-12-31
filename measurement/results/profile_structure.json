@@ -1,0 +1,124 @@
+{
+ "claude-sonnet-5-6": {
+  "n_fields": 10730,
+  "abstain": {
+   "sd_as_se": 0,
+   "rounding": 6,
+   "arm_swap": 107,
+   "exact": 8679,
+   "missing": 1900,
+   "row_swap": 2,
+   "other_value": 36
+  },
+  "guess": {
+   "sd_as_se": 2,
+   "rounding": 17,
+   "arm_swap": 116,
+   "exact": 9957,
+   "missing": 564,
+   "row_swap": 6,
+   "other_value": 68
+  },
+  "transition_from_abstention": {
+   "missing": 562,
+   "exact": 1245,
+   "arm_swap": 15,
+   "other_value": 60,
+   "sd_as_se": 2,
+   "rounding": 12,
+   "row_swap": 4
+  },
+  "n_abstained": 1900,
+  "rescued_pct": 66.16,
+  "corrupted_pct": 4.26,
+  "mnar": {
+   "by_table_kind": {
+    "baseline": 26.4,
+    "other": 5.4,
+    "outcome": 7.5
+   },
+   "by_arm_position": {
+    "0": 18.4,
+    "1": 18.4,
+    "2": 17.8,
+    "3": 15.0,
+    "4": 0.7
+   },
+   "by_n_arms": {
+    "2": 18.8,
+    "3": 22.1,
+    "4": 18.3,
+    "5": 4.1,
+    "6": 1.1
+   },
+   "median_gold_missing": 25.4,
+   "median_gold_present": 9.0
+  },
+  "arm_swap_offset": {
+   "-2": 27,
+   "-1": 28,
+   "1": 43,
+   "2": 8,
+   "3": 1
+  }
+ },
+ "claude-haiku-5-5": {
+  "n_fields": 10730,
+  "abstain": {
+   "sd_as_se": 0,
+   "rounding": 8,
+   "arm_swap": 122,
+   "exact": 7844,
+   "missing": 2584,
+   "row_swap": 6,
+   "other_value": 166
+  },
+  "guess": {
+   "sd_as_se": 0,
+   "rounding": 8,
+   "arm_swap": 125,
+   "exact": 8452,
+   "missing": 1873,
+   "row_swap": 8,
+   "other_value": 264
+  },
+  "transition_from_abstention": {
+   "missing": 1823,
+   "other_value": 37,
+   "exact": 723,
+   "row_swap": 1
+  },
+  "n_abstained": 2584,
+  "rescued_pct": 27.98,
+  "corrupted_pct": 1.47,
+  "mnar": {
+   "by_table_kind": {
+    "baseline": 36.7,
+    "other": 5.7,
+    "outcome": 10.2
+   },
+   "by_arm_position": {
+    "0": 24.5,
+    "1": 24.1,
+    "2": 27.9,
+    "3": 24.2,
+    "4": 0.7
+   },
+   "by_n_arms": {
+    "2": 23.6,
+    "3": 29.8,
+    "4": 32.3,
+    "5": 3.7,
+    "6": 1.1
+   },
+   "median_gold_missing": 23.5,
+   "median_gold_present": 8.9
+  },
+  "arm_swap_offset": {
+   "-2": 25,
+   "-1": 30,
+   "1": 66,
+   "3": 1
+  }
+ }
+}

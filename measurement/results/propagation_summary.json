@@ -1,0 +1,167 @@
+{
+ "profile": {
+  "haiku-5-5/abstain": {
+   "n_trials": 38,
+   "p_drop": 0.34210526315789475,
+   "p_wrong": 0.0,
+   "field_missing": 0.10238095238095238,
+   "field_wrong": 0.0
+  },
+  "haiku-5-5/guess": {
+   "n_trials": 38,
+   "p_drop": 0.34210526315789475,
+   "p_wrong": 0.07894736842105263,
+   "field_missing": 0.10476190476190476,
+   "field_wrong": 0.013095238095238096
+  },
+  "sonnet-5-6/abstain": {
+   "n_trials": 38,
+   "p_drop": 0.34210526315789475,
+   "p_wrong": 0.0,
+   "field_missing": 0.075,
+   "field_wrong": 0.0
+  },
+  "sonnet-5-6/guess": {
+   "n_trials": 38,
+   "p_drop": 0.10526315789473684,
+   "p_wrong": 0.0,
+   "field_missing": 0.025,
+   "field_wrong": 0.0
+  }
+ },
+ "reps": 5000,
+ "worst": {
+  "haiku-5-5/abstain|MCAR": {
+   "abs_d_bias_max": 0.0024,
+   "d_I2_max": 1.57,
+   "d_I2_min": -5.32,
+   "coverage_min": 87.84,
+   "coverage_clean_min": 89.34,
+   "d_coverage_min": -1.98,
+   "egger_fp_max": 11.96,
+   "egger_fp_clean_max": 13.16,
+   "d_egger_max": 0.52
+  },
+  "haiku-5-5/abstain|level": {
+   "abs_d_bias_max": 0.0209,
+   "d_I2_max": 1.49,
+   "d_I2_min": -5.36,
+   "coverage_min": 87.2,
+   "coverage_clean_min": 88.76,
+   "d_coverage_min": -2.08,
+   "egger_fp_max": 12.88,
+   "egger_fp_clean_max": 13.24,
+   "d_egger_max": 1.28
+  },
+  "haiku-5-5/abstain|effect": {
+   "abs_d_bias_max": 0.0887,
+   "d_I2_max": -1.91,
+   "d_I2_min": -24.42,
+   "coverage_min": 62.44,
+   "coverage_clean_min": 89.1,
+   "d_coverage_min": -32.1,
+   "egger_fp_max": 12.9,
+   "egger_fp_clean_max": 12.94,
+   "d_egger_max": 2.36
+  },
+  "haiku-5-5/guess|MCAR": {
+   "abs_d_bias_max": 0.0484,
+   "d_I2_max": 27.54,
+   "d_I2_min": -5.61,
+   "coverage_min": 83.96,
+   "coverage_clean_min": 89.82,
+   "d_coverage_min": -11.74,
+   "egger_fp_max": 12.76,
+   "egger_fp_clean_max": 13.78,
+   "d_egger_max": 1.98
+  },
+  "haiku-5-5/guess|level": {
+   "abs_d_bias_max": 0.0675,
+   "d_I2_max": 27.6,
+   "d_I2_min": -6.04,
+   "coverage_min": 83.02,
+   "coverage_clean_min": 89.34,
+   "d_coverage_min": -13.18,
+   "egger_fp_max": 12.52,
+   "egger_fp_clean_max": 13.78,
+   "d_egger_max": 0.74
+  },
+  "haiku-5-5/guess|effect": {
+   "abs_d_bias_max": 0.1219,
+   "d_I2_max": 16.74,
+   "d_I2_min": -24.69,
+   "coverage_min": 40.54,
+   "coverage_clean_min": 88.2,
+   "d_coverage_min": -54.24,
+   "egger_fp_max": 13.84,
+   "egger_fp_clean_max": 12.78,
+   "d_egger_max": 3.46
+  },
+  "sonnet-5-6/abstain|MCAR": {
+   "abs_d_bias_max": 0.0017,
+   "d_I2_max": 1.58,
+   "d_I2_min": -5.17,
+   "coverage_min": 87.42,
+   "coverage_clean_min": 88.94,
+   "d_coverage_min": -1.8,
+   "egger_fp_max": 13.18,
+   "egger_fp_clean_max": 13.56,
+   "d_egger_max": 1.0
+  },
+  "sonnet-5-6/abstain|level": {
+   "abs_d_bias_max": 0.0221,
+   "d_I2_max": 1.67,
+   "d_I2_min": -5.19,
+   "coverage_min": 87.26,
+   "coverage_clean_min": 88.9,
+   "d_coverage_min": -2.34,
+   "egger_fp_max": 12.94,
+   "egger_fp_clean_max": 13.58,
+   "d_egger_max": 0.48
+  },
+  "sonnet-5-6/abstain|effect": {
+   "abs_d_bias_max": 0.0891,
+   "d_I2_max": -2.12,
+   "d_I2_min": -24.57,
+   "coverage_min": 60.64,
+   "coverage_clean_min": 89.62,
+   "d_coverage_min": -33.38,
+   "egger_fp_max": 13.06,
+   "egger_fp_clean_max": 12.74,
+   "d_egger_max": 2.42
+  },
+  "sonnet-5-6/guess|MCAR": {
+   "abs_d_bias_max": 0.0011,
+   "d_I2_max": 0.49,
+   "d_I2_min": -1.51,
+   "coverage_min": 88.36,
+   "coverage_clean_min": 89.04,
+   "d_coverage_min": -0.82,
+   "egger_fp_max": 13.48,
+   "egger_fp_clean_max": 13.46,
+   "d_egger_max": 0.44
+  },
+  "sonnet-5-6/guess|level": {
+   "abs_d_bias_max": 0.0073,
+   "d_I2_max": 0.49,
+   "d_I2_min": -1.97,
+   "coverage_min": 88.06,
+   "coverage_clean_min": 88.42,
+   "d_coverage_min": -0.8,
+   "egger_fp_max": 12.96,
+   "egger_fp_clean_max": 13.46,
+   "d_egger_max": 0.78
+  },
+  "sonnet-5-6/guess|effect": {
+   "abs_d_bias_max": 0.0268,
+   "d_I2_max": -0.63,
+   "d_I2_min": -7.48,
+   "coverage_min": 87.28,
+   "coverage_clean_min": 88.92,
+   "d_coverage_min": -4.62,
+   "egger_fp_max": 13.52,
+   "egger_fp_clean_max": 13.68,
+   "d_egger_max": 1.12
+  }
+ }
+}

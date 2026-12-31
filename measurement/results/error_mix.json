@@ -1,0 +1,84 @@
+{
+ "claude-haiku-5-5/abstain": {
+  "n_fields": 10730,
+  "counts": {
+   "exact": 7844,
+   "missing": 2584,
+   "other_value": 166,
+   "row_swap": 6,
+   "arm_swap": 122,
+   "rounding": 8
+  },
+  "pct": {
+   "exact": 73.103,
+   "missing": 24.082,
+   "other_value": 1.547,
+   "row_swap": 0.056,
+   "arm_swap": 1.137,
+   "rounding": 0.075
+  },
+  "wrong_pct": 2.74
+ },
+ "claude-haiku-5-5/guess": {
+  "n_fields": 10730,
+  "counts": {
+   "exact": 8452,
+   "missing": 1873,
+   "other_value": 264,
+   "row_swap": 8,
+   "arm_swap": 125,
+   "rounding": 8
+  },
+  "pct": {
+   "exact": 78.77,
+   "missing": 17.456,
+   "other_value": 2.46,
+   "row_swap": 0.075,
+   "arm_swap": 1.165,
+   "rounding": 0.075
+  },
+  "wrong_pct": 3.7
+ },
+ "claude-sonnet-5-6/abstain": {
+  "n_fields": 10730,
+  "counts": {
+   "exact": 8679,
+   "missing": 1900,
+   "other_value": 36,
+   "arm_swap": 107,
+   "rounding": 6,
+   "row_swap": 2
+  },
+  "pct": {
+   "exact": 80.885,
+   "missing": 17.707,
+   "other_value": 0.336,
+   "arm_swap": 0.997,
+   "rounding": 0.056,
+   "row_swap": 0.019
+  },
+  "wrong_pct": 1.351
+ },
+ "claude-sonnet-5-6/guess": {
+  "n_fields": 10730,
+  "counts": {
+   "exact": 9957,
+   "missing": 564,
+   "arm_swap": 116,
+   "sd_as_se": 2,
+   "other_value": 68,
+   "rounding": 17,
+   "row_swap": 6
+  },
+  "pct": {
+   "exact": 92.796,
+   "missing": 5.256,
+   "arm_swap": 1.081,
+   "sd_as_se": 0.019,
+   "other_value": 0.634,
+   "rounding": 0.158,
+   "row_swap": 0.056
+  },
+  "wrong_pct": 1.789
+ }
+}

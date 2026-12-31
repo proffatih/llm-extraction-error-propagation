@@ -1,0 +1,17 @@
+{
+ "pmcid": "PMC13548548",
+ "model": "claude-haiku-5-5",
+ "arm": "abstain",
+ "n_targets": 8,
+ "n_parsed": 0,
+ "stop_reason": "max_tokens",
+ "seconds": 4.6,
+ "usage": {
+  "input": 784,
+  "output": 960,
+  "cache_write": 10272,
+  "cache_read": 0
+ },
+ "answers": {},
+ "raw_response": ""
+}

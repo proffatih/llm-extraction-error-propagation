@@ -1,0 +1,413 @@
+{
+ "conditions": [
+  "claude-haiku-5-5/abstain",
+  "claude-haiku-5-5/guess",
+  "claude-sonnet-5-6/abstain",
+  "claude-sonnet-5-6/guess"
+ ],
+ "corpus": {
+  "n_conditions": 4,
+  "fields_per_condition": 10730,
+  "field_decisions_total": 42920,
+  "trials": 141,
+  "tables": 261,
+  "cells": 5365,
+  "llm_calls": 564,
+  "cells_by_table_kind": {
+   "other": 1463,
+   "baseline": 3062,
+   "outcome": 840
+  },
+  "outcome_trials": 38
+ },
+ "profile_all_cells": {
+  "claude-haiku-5-5/abstain": {
+   "n_fields": 10730,
+   "exact": 73.1,
+   "missing": 24.08,
+   "rounded": 0.07,
+   "wrong": 2.74,
+   "wrong_n": 294,
+   "mechanisms": {
+    "arm_swap": 122,
+    "other_value": 166,
+    "row_swap": 6
+   }
+  },
+  "claude-haiku-5-5/guess": {
+   "n_fields": 10730,
+   "exact": 78.77,
+   "missing": 17.46,
+   "rounded": 0.07,
+   "wrong": 3.7,
+   "wrong_n": 397,
+   "mechanisms": {
+    "arm_swap": 125,
+    "other_value": 264,
+    "row_swap": 8
+   }
+  },
+  "claude-sonnet-5-6/abstain": {
+   "n_fields": 10730,
+   "exact": 80.89,
+   "missing": 17.71,
+   "rounded": 0.06,
+   "wrong": 1.35,
+   "wrong_n": 145,
+   "mechanisms": {
+    "arm_swap": 107,
+    "other_value": 36,
+    "row_swap": 2
+   }
+  },
+  "claude-sonnet-5-6/guess": {
+   "n_fields": 10730,
+   "exact": 92.8,
+   "missing": 5.26,
+   "rounded": 0.16,
+   "wrong": 1.79,
+   "wrong_n": 192,
+   "mechanisms": {
+    "arm_swap": 116,
+    "other_value": 68,
+    "row_swap": 6,
+    "sd_as_se": 2
+   }
+  }
+ },
+ "profile_outcome_cells": {
+  "claude-haiku-5-5/abstain": {
+   "n_fields": 1680,
+   "exact": 89.76,
+   "missing": 10.24,
+   "rounded": 0.0,
+   "wrong": 0.0,
+   "wrong_n": 0,
+   "mechanisms": {}
+  },
+  "claude-haiku-5-5/guess": {
+   "n_fields": 1680,
+   "exact": 88.21,
+   "missing": 10.48,
+   "rounded": 0.0,
+   "wrong": 1.31,
+   "wrong_n": 22,
+   "mechanisms": {
+    "other_value": 22
+   }
+  },
+  "claude-sonnet-5-6/abstain": {
+   "n_fields": 1680,
+   "exact": 92.5,
+   "missing": 7.5,
+   "rounded": 0.0,
+   "wrong": 0.0,
+   "wrong_n": 0,
+   "mechanisms": {}
+  },
+  "claude-sonnet-5-6/guess": {
+   "n_fields": 1680,
+   "exact": 97.5,
+   "missing": 2.5,
+   "rounded": 0.0,
+   "wrong": 0.0,
+   "wrong_n": 0,
+   "mechanisms": {}
+  }
+ },
+ "mnar": {
+  "claude-haiku-5-5/abstain": {
+   "all": {
+    "median_gold_missing": 23.5,
+    "median_gold_read": 8.9,
+    "n_missing": 2584,
+    "n_read": 8146
+   },
+   "outcome": {
+    "median_gold_missing": 23.66,
+    "median_gold_read": 8.0,
+    "n_missing": 172,
+    "n_read": 1508
+   },
+   "missing_by_table_kind": {
+    "baseline": 36.68,
+    "other": 5.67,
+    "outcome": 10.24
+   }
+  },
+  "claude-haiku-5-5/guess": {
+   "all": {
+    "median_gold_missing": 25.0,
+    "median_gold_read": 9.1,
+    "n_missing": 1873,
+    "n_read": 8857
+   },
+   "outcome": {
+    "median_gold_missing": 13.0,
+    "median_gold_read": 8.62,
+    "n_missing": 176,
+    "n_read": 1504
+   },
+   "missing_by_table_kind": {
+    "baseline": 25.69,
+    "other": 4.24,
+    "outcome": 10.48
+   }
+  },
+  "claude-sonnet-5-6/abstain": {
+   "all": {
+    "median_gold_missing": 25.35,
+    "median_gold_read": 9.0,
+    "n_missing": 1900,
+    "n_read": 8830
+   },
+   "outcome": {
+    "median_gold_missing": 25.2,
+    "median_gold_read": 8.28,
+    "n_missing": 126,
+    "n_read": 1554
+   },
+   "missing_by_table_kind": {
+    "baseline": 26.37,
+    "other": 5.43,
+    "outcome": 7.5
+   }
+  },
+  "claude-sonnet-5-6/guess": {
+   "all": {
+    "median_gold_missing": 18.6,
+    "median_gold_read": 10.7,
+    "n_missing": 564,
+    "n_read": 10166
+   },
+   "outcome": {
+    "median_gold_missing": 20.7,
+    "median_gold_read": 8.79,
+    "n_missing": 42,
+    "n_read": 1638
+   },
+   "missing_by_table_kind": {
+    "baseline": 7.77,
+    "other": 1.57,
+    "outcome": 2.5
+   }
+  }
+ },
+ "forcing": {
+  "claude-haiku-5-5": {
+   "n_abstained": 2584,
+   "rescued_exact_pct": 27.98,
+   "corrupted_pct": 1.47,
+   "still_missing_pct": 70.55,
+   "transition": {
+    "exact": 723,
+    "missing": 1823,
+    "other_value": 37,
+    "row_swap": 1
+   },
+   "outcome_only": {
+    "n_abstained": 172,
+    "rescued_exact_pct": 17.44,
+    "corrupted_pct": 9.3
+   }
+  },
+  "claude-sonnet-5-6": {
+   "n_abstained": 1900,
+   "rescued_exact_pct": 65.53,
+   "corrupted_pct": 4.26,
+   "still_missing_pct": 29.58,
+   "transition": {
+    "arm_swap": 15,
+    "exact": 1245,
+    "missing": 562,
+    "other_value": 60,
+    "rounding": 12,
+    "row_swap": 4,
+    "sd_as_se": 2
+   },
+   "outcome_only": {
+    "n_abstained": 126,
+    "rescued_exact_pct": 66.67,
+    "corrupted_pct": 0.0
+   }
+  }
+ },
+ "study_level": {
+  "claude-haiku-5-5/abstain": {
+   "n_trials_with_outcome_cells": 38,
+   "pct_trials_any_missing_field": 34.21,
+   "pct_trials_any_wrong_field": 0.0,
+   "pct_trials_all_fields_missing": 0.0
+  },
+  "claude-haiku-5-5/guess": {
+   "n_trials_with_outcome_cells": 38,
+   "pct_trials_any_missing_field": 34.21,
+   "pct_trials_any_wrong_field": 7.89,
+   "pct_trials_all_fields_missing": 0.0
+  },
+  "claude-sonnet-5-6/abstain": {
+   "n_trials_with_outcome_cells": 38,
+   "pct_trials_any_missing_field": 34.21,
+   "pct_trials_any_wrong_field": 0.0,
+   "pct_trials_all_fields_missing": 0.0
+  },
+  "claude-sonnet-5-6/guess": {
+   "n_trials_with_outcome_cells": 38,
+   "pct_trials_any_missing_field": 10.53,
+   "pct_trials_any_wrong_field": 0.0,
+   "pct_trials_all_fields_missing": 0.0
+  }
+ },
+ "propagation_design": {
+  "reps": 5000,
+  "cells": 288,
+  "k": [
+   5,
+   10,
+   20,
+   50
+  ],
+  "tau2": [
+   0.0,
+   0.02,
+   0.08
+  ],
+  "mu": [
+   0.0,
+   0.3
+  ],
+  "dropout_models": [
+   "MCAR",
+   "effect",
+   "level"
+  ]
+ },
+ "propagation_worst": {
+  "haiku-5-5/abstain|MCAR": {
+   "abs_d_bias_max": 0.0024,
+   "d_I2_max": 1.57,
+   "d_cov_min": -1.98,
+   "d_egger_max": 0.52,
+   "cov_clean_min": 89.34,
+   "cov_err_min": 87.84
+  },
+  "haiku-5-5/abstain|effect": {
+   "abs_d_bias_max": 0.0887,
+   "d_I2_max": -1.91,
+   "d_cov_min": -32.1,
+   "d_egger_max": 2.36,
+   "cov_clean_min": 89.1,
+   "cov_err_min": 62.44
+  },
+  "haiku-5-5/abstain|level": {
+   "abs_d_bias_max": 0.0209,
+   "d_I2_max": 1.49,
+   "d_cov_min": -2.08,
+   "d_egger_max": 1.28,
+   "cov_clean_min": 88.76,
+   "cov_err_min": 87.2
+  },
+  "haiku-5-5/guess|MCAR": {
+   "abs_d_bias_max": 0.0484,
+   "d_I2_max": 27.54,
+   "d_cov_min": -11.74,
+   "d_egger_max": 1.98,
+   "cov_clean_min": 89.82,
+   "cov_err_min": 83.96
+  },
+  "haiku-5-5/guess|effect": {
+   "abs_d_bias_max": 0.1219,
+   "d_I2_max": 16.74,
+   "d_cov_min": -54.24,
+   "d_egger_max": 3.46,
+   "cov_clean_min": 88.2,
+   "cov_err_min": 40.54
+  },
+  "haiku-5-5/guess|level": {
+   "abs_d_bias_max": 0.0675,
+   "d_I2_max": 27.6,
+   "d_cov_min": -13.18,
+   "d_egger_max": 0.74,
+   "cov_clean_min": 89.34,
+   "cov_err_min": 83.02
+  },
+  "sonnet-5-6/abstain|MCAR": {
+   "abs_d_bias_max": 0.0017,
+   "d_I2_max": 1.58,
+   "d_cov_min": -1.8,
+   "d_egger_max": 1.0,
+   "cov_clean_min": 88.94,
+   "cov_err_min": 87.42
+  },
+  "sonnet-5-6/abstain|effect": {
+   "abs_d_bias_max": 0.0891,
+   "d_I2_max": -2.12,
+   "d_cov_min": -33.38,
+   "d_egger_max": 2.42,
+   "cov_clean_min": 89.62,
+   "cov_err_min": 60.64
+  },
+  "sonnet-5-6/abstain|level": {
+   "abs_d_bias_max": 0.0221,
+   "d_I2_max": 1.67,
+   "d_cov_min": -2.34,
+   "d_egger_max": 0.48,
+   "cov_clean_min": 88.9,
+   "cov_err_min": 87.26
+  },
+  "sonnet-5-6/guess|MCAR": {
+   "abs_d_bias_max": 0.0011,
+   "d_I2_max": 0.49,
+   "d_cov_min": -0.82,
+   "d_egger_max": 0.44,
+   "cov_clean_min": 89.04,
+   "cov_err_min": 88.36
+  },
+  "sonnet-5-6/guess|effect": {
+   "abs_d_bias_max": 0.0268,
+   "d_I2_max": -0.63,
+   "d_cov_min": -4.62,
+   "d_egger_max": 1.12,
+   "cov_clean_min": 88.92,
+   "cov_err_min": 87.28
+  },
+  "sonnet-5-6/guess|level": {
+   "abs_d_bias_max": 0.0073,
+   "d_I2_max": 0.49,
+   "d_cov_min": -0.8,
+   "d_egger_max": 0.78,
+   "cov_clean_min": 88.42,
+   "cov_err_min": 88.06
+  }
+ },
+ "propagation_profile": {
+  "haiku-5-5/abstain": {
+   "n_trials": 38,
+   "p_drop": 0.34210526315789475,
+   "p_wrong": 0.0,
+   "field_missing": 0.10238095238095238,
+   "field_wrong": 0.0
+  },
+  "haiku-5-5/guess": {
+   "n_trials": 38,
+   "p_drop": 0.34210526315789475,
+   "p_wrong": 0.07894736842105263,
+   "field_missing": 0.10476190476190476,
+   "field_wrong": 0.013095238095238096
+  },
+  "sonnet-5-6/abstain": {
+   "n_trials": 38,
+   "p_drop": 0.34210526315789475,
+   "p_wrong": 0.0,
+   "field_missing": 0.075,
+   "field_wrong": 0.0
+  },
+  "sonnet-5-6/guess": {
+   "n_trials": 38,
+   "p_drop": 0.10526315789473684,
+   "p_wrong": 0.0,
+   "field_missing": 0.025,
+   "field_wrong": 0.0
+  }
+ }
+}

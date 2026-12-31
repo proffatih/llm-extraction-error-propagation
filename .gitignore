@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+# article snapshots: not ours to redistribute, rebuilt by fetch_corpus.py
+measurement/data/xml/
+measurement/data/text/

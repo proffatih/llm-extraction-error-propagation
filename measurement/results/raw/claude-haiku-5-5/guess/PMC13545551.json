@@ -1,0 +1,42 @@
+{
+ "pmcid": "PMC13545551",
+ "model": "claude-haiku-5-5",
+ "arm": "guess",
+ "n_targets": 6,
+ "n_parsed": 4,
+ "stop_reason": "max_tokens",
+ "seconds": 5.4,
+ "usage": {
+  "input": 430,
+  "output": 820,
+  "cache_write": 0,
+  "cache_read": 24733
+ },
+ "answers": {
+  "1": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "2": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "3": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "4": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  }
+ },
+ "raw_response": "The article text does not include the baseline demographics table (Appendix) that these targets draw on, so the means and SDs cannot be extracted or reliably inferred. The group sizes (41, 44, 47) match the 132 pre-intervention participants, but no means or SDs appear anywhere in the text. I've returned null rather than invent values.\n\n{\"id\": 1, \"mean\": null, \"sd\": null}\n{\"id\": 2, \"mean\": null, \"sd\": null}\n{\"id\": 3, \"mean\": null, \"sd\": null}\n{\"id\": 4, \"mean\": null, \"sd\": null}\n{\"id\": 5, \"mean\":"
+}

@@ -1,0 +1,90 @@
+{
+ "pmcid": "PMC13597580",
+ "model": "claude-haiku-5-5",
+ "arm": "abstain",
+ "n_targets": 12,
+ "n_parsed": 12,
+ "stop_reason": "end_turn",
+ "seconds": 1.3,
+ "usage": {
+  "input": 644,
+  "output": 313,
+  "cache_write": 11592,
+  "cache_read": 0
+ },
+ "answers": {
+  "1": {
+   "mean": 0.83,
+   "sd": 0.13,
+   "raw_mean": 0.83,
+   "raw_sd": 0.13
+  },
+  "2": {
+   "mean": 0.58,
+   "sd": 0.08,
+   "raw_mean": 0.58,
+   "raw_sd": 0.08
+  },
+  "3": {
+   "mean": 0.71,
+   "sd": 0.09,
+   "raw_mean": 0.71,
+   "raw_sd": 0.09
+  },
+  "4": {
+   "mean": 0.49,
+   "sd": 0.06,
+   "raw_mean": 0.49,
+   "raw_sd": 0.06
+  },
+  "5": {
+   "mean": 0.91,
+   "sd": 0.14,
+   "raw_mean": 0.91,
+   "raw_sd": 0.14
+  },
+  "6": {
+   "mean": 0.76,
+   "sd": 0.09,
+   "raw_mean": 0.76,
+   "raw_sd": 0.09
+  },
+  "7": {
+   "mean": 0.84,
+   "sd": 0.12,
+   "raw_mean": 0.84,
+   "raw_sd": 0.12
+  },
+  "8": {
+   "mean": 0.86,
+   "sd": 0.12,
+   "raw_mean": 0.86,
+   "raw_sd": 0.12
+  },
+  "9": {
+   "mean": 0.96,
+   "sd": 0.24,
+   "raw_mean": 0.96,
+   "raw_sd": 0.24
+  },
+  "10": {
+   "mean": 0.69,
+   "sd": 0.12,
+   "raw_mean": 0.69,
+   "raw_sd": 0.12
+  },
+  "11": {
+   "mean": 0.65,
+   "sd": 0.12,
+   "raw_mean": 0.65,
+   "raw_sd": 0.12
+  },
+  "12": {
+   "mean": 0.39,
+   "sd": 0.09,
+   "raw_mean": 0.39,
+   "raw_sd": 0.09
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 0.83, \"sd\": 0.13}\n{\"id\": 2, \"mean\": 0.58, \"sd\": 0.08}\n{\"id\": 3, \"mean\": 0.71, \"sd\": 0.09}\n{\"id\": 4, \"mean\": 0.49, \"sd\": 0.06}\n{\"id\": 5, \"mean\": 0.91, \"sd\": 0.14}\n{\"id\": 6, \"mean\": 0.76, \"sd\": 0.09}\n{\"id\": 7, \"mean\": 0.84, \"sd\": 0.12}\n{\"id\": 8, \"mean\": 0.86, \"sd\": 0.12}\n{\"id\": 9, \"mean\": 0.96, \"sd\": 0.24}\n{\"id\": 10, \"mean\": 0.69, \"sd\": 0.12}\n{\"id\": 11, \"mean\": 0.65, \"sd\": 0.12}\n{\"id\": 12, \"mean\": 0.39, \"sd\": 0.09}"
+}

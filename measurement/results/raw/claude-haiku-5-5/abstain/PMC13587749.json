@@ -1,0 +1,294 @@
+{
+ "pmcid": "PMC13587749",
+ "model": "claude-haiku-5-5",
+ "arm": "abstain",
+ "n_targets": 46,
+ "n_parsed": 46,
+ "stop_reason": "end_turn",
+ "seconds": 6.3,
+ "usage": {
+  "input": 1950,
+  "output": 1783,
+  "cache_write": 12917,
+  "cache_read": 0
+ },
+ "answers": {
+  "1": {
+   "mean": 56.6,
+   "sd": 7.5,
+   "raw_mean": 56.6,
+   "raw_sd": 7.5
+  },
+  "2": {
+   "mean": 55.9,
+   "sd": 7.6,
+   "raw_mean": 55.9,
+   "raw_sd": 7.6
+  },
+  "3": {
+   "mean": 62.1,
+   "sd": 6.6,
+   "raw_mean": 62.1,
+   "raw_sd": 6.6
+  },
+  "4": {
+   "mean": 61.1,
+   "sd": 6.8,
+   "raw_mean": 61.1,
+   "raw_sd": 6.8
+  },
+  "5": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "6": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "7": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "8": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "9": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "10": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "11": {
+   "mean": 6.1,
+   "sd": 0.7,
+   "raw_mean": 6.1,
+   "raw_sd": 0.7
+  },
+  "12": {
+   "mean": 6.1,
+   "sd": 0.7,
+   "raw_mean": 6.1,
+   "raw_sd": 0.7
+  },
+  "13": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "14": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "15": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "16": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "17": {
+   "mean": 24.3,
+   "sd": 3.5,
+   "raw_mean": 24.3,
+   "raw_sd": 3.5
+  },
+  "18": {
+   "mean": 25.5,
+   "sd": 2.5,
+   "raw_mean": 25.5,
+   "raw_sd": 2.5
+  },
+  "19": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "20": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "21": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "22": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "23": {
+   "mean": 137.0,
+   "sd": 15.2,
+   "raw_mean": 137.0,
+   "raw_sd": 15.2
+  },
+  "24": {
+   "mean": 141.3,
+   "sd": 14.0,
+   "raw_mean": 141.3,
+   "raw_sd": 14.0
+  },
+  "25": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "26": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "27": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "28": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "29": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "30": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "31": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "32": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "33": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "34": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "35": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "36": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "37": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "38": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "39": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "40": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "41": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "42": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "43": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "44": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "45": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  },
+  "46": {
+   "mean": null,
+   "sd": null,
+   "raw_mean": null,
+   "raw_sd": null
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 56.6, \"sd\": 7.5}\n{\"id\": 2, \"mean\": 55.9, \"sd\": 7.6}\n{\"id\": 3, \"mean\": 62.1, \"sd\": 6.6}\n{\"id\": 4, \"mean\": 61.1, \"sd\": 6.8}\n{\"id\": 5, \"mean\": null, \"sd\": null}\n{\"id\": 6, \"mean\": null, \"sd\": null}\n{\"id\": 7, \"mean\": null, \"sd\": null}\n{\"id\": 8, \"mean\": null, \"sd\": null}\n{\"id\": 9, \"mean\": null, \"sd\": null}\n{\"id\": 10, \"mean\": null, \"sd\": null}\n{\"id\": 11, \"mean\": 6.1, \"sd\": 0.7}\n{\"id\": 12, \"mean\": 6.1, \"sd\": 0.7}\n{\"id\": 13, \"mean\": null, \"sd\": null}\n{\"id\": 14, \"mean\": null, \"sd\": null}\n{\"id\": 15, \"mean\": null, \"sd\": null}\n{\"id\": 16, \"mean\": null, \"sd\": null}\n{\"id\": 17, \"mean\": 24.3, \"sd\": 3.5}\n{\"id\": 18, \"mean\": 25.5, \"sd\": 2.5}\n{\"id\": 19, \"mean\": null, \"sd\": null}\n{\"id\": 20, \"mean\": null, \"sd\": null}\n{\"id\": 21, \"mean\": null, \"sd\": null}\n{\"id\": 22, \"mean\": null, \"sd\": null}\n{\"id\": 23, \"mean\": 137.0, \"sd\": 15.2}\n{\"id\": 24, \"mean\": 141.3, \"sd\": 14.0}\n{\"id\": 25, \"mean\": null, \"sd\": null}\n{\"id\": 26, \"mean\": null, \"sd\": null}\n{\"id\": 27, \"mean\": null, \"sd\": null}\n{\"id\": 28, \"mean\": null, \"sd\": null}\n{\"id\": 29, \"mean\": null, \"sd\": null}\n{\"id\": 30, \"mean\": null, \"sd\": null}\n{\"id\": 31, \"mean\": null, \"sd\": null}\n{\"id\": 32, \"mean\": null, \"sd\": null}\n{\"id\": 33, \"mean\": null, \"sd\": null}\n{\"id\": 34, \"mean\": null, \"sd\": null}\n{\"id\": 35, \"mean\": null, \"sd\": null}\n{\"id\": 36, \"mean\": null, \"sd\": null}\n{\"id\": 37, \"mean\": null, \"sd\": null}\n{\"id\": 38, \"mean\": null, \"sd\": null}\n{\"id\": 39, \"mean\": null, \"sd\": null}\n{\"id\": 40, \"mean\": null, \"sd\": null}\n{\"id\": 41, \"mean\": null, \"sd\": null}\n{\"id\": 42, \"mean\": null, \"sd\": null}\n{\"id\": 43, \"mean\": null, \"sd\": null}\n{\"id\": 44, \"mean\": null, \"sd\": null}\n{\"id\": 45, \"mean\": null, \"sd\": null}\n{\"id\": 46, \"mean\": null, \"sd\": null}"
+}

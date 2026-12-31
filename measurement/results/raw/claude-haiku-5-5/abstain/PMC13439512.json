@@ -1,0 +1,54 @@
+{
+ "pmcid": "PMC13439512",
+ "model": "claude-haiku-5-5",
+ "arm": "abstain",
+ "n_targets": 6,
+ "n_parsed": 6,
+ "stop_reason": "end_turn",
+ "seconds": 1.1,
+ "usage": {
+  "input": 670,
+  "output": 157,
+  "cache_write": 18684,
+  "cache_read": 0
+ },
+ "answers": {
+  "1": {
+   "mean": 2.0,
+   "sd": 0.5,
+   "raw_mean": 2.0,
+   "raw_sd": 0.5
+  },
+  "2": {
+   "mean": 2.2,
+   "sd": 0.7,
+   "raw_mean": 2.2,
+   "raw_sd": 0.7
+  },
+  "3": {
+   "mean": 27.1,
+   "sd": 4.0,
+   "raw_mean": 27.1,
+   "raw_sd": 4.0
+  },
+  "4": {
+   "mean": 27.7,
+   "sd": 3.7,
+   "raw_mean": 27.7,
+   "raw_sd": 3.7
+  },
+  "5": {
+   "mean": 27.4,
+   "sd": 9.3,
+   "raw_mean": 27.4,
+   "raw_sd": 9.3
+  },
+  "6": {
+   "mean": 40.3,
+   "sd": 9.8,
+   "raw_mean": 40.3,
+   "raw_sd": 9.8
+  }
+ },
+ "raw_response": "{\"id\": 1, \"mean\": 2.0, \"sd\": 0.5}\n{\"id\": 2, \"mean\": 2.2, \"sd\": 0.7}\n{\"id\": 3, \"mean\": 27.1, \"sd\": 4.0}\n{\"id\": 4, \"mean\": 27.7, \"sd\": 3.7}\n{\"id\": 5, \"mean\": 27.4, \"sd\": 9.3}\n{\"id\": 6, \"mean\": 40.3, \"sd\": 9.8}"
+}
